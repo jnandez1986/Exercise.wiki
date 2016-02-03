@@ -1,3 +1,3 @@
 Welcome to the Exercise wiki!
 
-###Made in GitHub's page.
+###Made in CLI.
